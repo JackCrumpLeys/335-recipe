@@ -1,0 +1,20 @@
+.recipes {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+}
+
+.recipe {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+}
+
+.recipes ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-around;
+}
